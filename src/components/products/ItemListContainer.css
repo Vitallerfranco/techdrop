@@ -1,0 +1,20 @@
+/* src/components/products/ItemListContainer.css */
+.list-container {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.list-title {
+  font-size: 1.8rem;
+  color: #3b9eff;
+  margin-bottom: 1.5rem;
+  font-weight: 700;
+}
+
+.loading {
+  text-align: center;
+  padding: 4rem;
+  font-size: 1.2rem;
+  color: #888;
+}

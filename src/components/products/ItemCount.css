@@ -1,0 +1,61 @@
+/* src/components/products/ItemCount.css */
+.item-count {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.count-controls {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.count-btn {
+  width: 36px;
+  height: 36px;
+  background-color: #1a3a5c;
+  color: #3b9eff;
+  border: 1px solid #3b9eff;
+  border-radius: 8px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s;
+}
+
+.count-btn:hover {
+  background-color: #3b9eff;
+  color: #0f0f1a;
+}
+
+.count-value {
+  font-size: 1.3rem;
+  font-weight: 700;
+  min-width: 24px;
+  text-align: center;
+}
+
+.stock-info {
+  font-size: 0.85rem;
+  color: #777;
+}
+
+.add-btn {
+  background-color: #3b9eff;
+  color: #0f0f1a;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: opacity 0.2s;
+  align-self: flex-start;
+}
+
+.add-btn:hover {
+  opacity: 0.85;
+}

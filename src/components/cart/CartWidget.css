@@ -1,0 +1,23 @@
+/* src/components/cart/CartWidget.css */
+.cart-widget {
+  position: relative;
+  font-size: 1.5rem;
+  text-decoration: none;
+  color: #e0e0e0;
+}
+
+.badge {
+  position: absolute;
+  top: -8px;
+  right: -10px;
+  background-color: #3b9eff;
+  color: white;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  font-size: 0.7rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+}
